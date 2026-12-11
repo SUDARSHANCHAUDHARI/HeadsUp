@@ -40,13 +40,14 @@ command -v python3 >/dev/null || { echo "python3 not found; it ships with macOS"
 
 HEADSUP_STATE_HOOK="$state_hook" HEADSUP_ASK_HOOK="$ask_hook" \
 HEADSUP_SETTINGS="$settings" HEADSUP_MODE="$mode" python3 -I - <<'PY'
-import json, os, shutil, sys, time
+import json, os, shlex, shutil, sys, time
 
 path = os.environ["HEADSUP_SETTINGS"]
 mode = os.environ["HEADSUP_MODE"]
 
-state_command = f'bash {os.environ["HEADSUP_STATE_HOOK"]}'
-ask_command = f'bash {os.environ["HEADSUP_ASK_HOOK"]}'
+# Quoted, so a clone under a path with spaces still runs; a plain path is unchanged.
+state_command = f'bash {shlex.quote(os.environ["HEADSUP_STATE_HOOK"])}'
+ask_command = f'bash {shlex.quote(os.environ["HEADSUP_ASK_HOOK"])}'
 
 # The status hook: cheap, never blocks, wanted on everything that changes what
 # the head should show.
