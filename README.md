@@ -1,5 +1,7 @@
 # HeadsUp
 
+**Project page:** https://headsup-ai.sudarshantechlabs.com
+
 [![Release](https://img.shields.io/github/v/release/SUDARSHANCHAUDHARI/HeadsUp?color=4c1)](https://github.com/SUDARSHANCHAUDHARI/HeadsUp/releases/latest) ![License](https://img.shields.io/badge/License-MIT-blue) ![Swift](https://img.shields.io/badge/Swift-5.9+-F05138?logo=swift&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-13+-000000?logo=apple&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-bun-3178C6?logo=typescript&logoColor=white) [![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/sudarshanchaudhari)
 
 > A floating robot head on your Mac that shows what Claude Code is doing right now.
